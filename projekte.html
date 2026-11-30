@@ -10,20 +10,20 @@
 <style>
 body{margin:0;background:#FFFFFF}
 a{color:#141414}a:hover{color:#0606F5}
-.pz .lift{transition:transform .7s cubic-bezier(.22,1,.36,1),opacity .5s ease;transform-origin:50% 40%;will-change:transform}
-.pz .shot{opacity:0;transform:scale(.9) translateY(12px);transition:opacity .55s .08s ease,transform .7s cubic-bezier(.22,1,.36,1);will-change:transform,opacity}
-.pz{transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
-.pz .pname{transition:color .3s}
+.pz .lift{transition:transform 1.8s cubic-bezier(.16,1,.3,1),opacity 1.2s ease;transform-origin:50% 40%;will-change:transform}
+.pz .shot{opacity:0;transform:scale(.9) translateY(12px);transition:opacity 1.4s .2s ease,transform 1.8s .1s cubic-bezier(.16,1,.3,1);will-change:transform,opacity}
+.pz{transition:opacity 1.6s ease,transform 1.8s cubic-bezier(.16,1,.3,1)}
+.pz .pname{transition:color .9s ease}
 .pz:hover .pname,.pz:focus-visible .pname{color:#0606F5}
 .pz:focus-visible{outline:2px solid #0606F5;outline-offset:8px}
 @media (max-width: 760px){.pgrid{grid-template-columns:minmax(0,1fr) !important;row-gap:56px !important}}
 @media (prefers-reduced-motion: reduce){.pz .lift,.pz .shot{transition:none}}
 @media (max-width: 760px){
 .scroller{height:100dvh !important}
-.pz{transition:opacity 1.3s ease,transform 1.5s cubic-bezier(.16,1,.3,1) !important}
-.pz .lift{transition:transform 1.4s cubic-bezier(.16,1,.3,1),opacity 1s ease !important}
-.pz .shot{transition:opacity 1.1s .2s ease,transform 1.4s .1s cubic-bezier(.16,1,.3,1) !important}
-.pz .pname{transition:color .8s ease !important}
+.pz{transition:opacity 2s ease,transform 2.2s cubic-bezier(.16,1,.3,1) !important}
+.pz .lift{transition:transform 2.4s cubic-bezier(.16,1,.3,1),opacity 1.6s ease !important}
+.pz .shot{transition:opacity 1.8s .35s ease,transform 2.3s .2s cubic-bezier(.16,1,.3,1) !important}
+.pz .pname{transition:color 1.2s ease !important}
 .stage{height:100dvh !important}
 header{padding:16px 20px !important}
 header nav{gap:16px !important;font-size:14px !important}
