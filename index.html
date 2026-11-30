@@ -126,7 +126,7 @@ footer{padding:32px 20px !important;gap:32px !important}
         </li>
       </ol>
 
-      <div data-t-style="position: absolute; left: 50%; top: 31%; transform: translate(-50%, {{fin.y}}px); width: min(1100px, 92%); display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; opacity: {{fin.o}}; pointer-events: {{fin.pe}}; z-index: 7">
+      <div data-t-style="position: absolute; left: 50%; top: 29%; transform: translate(-50%, {{fin.y}}px); width: min(1100px, 92%); display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; opacity: {{fin.o}}; pointer-events: {{fin.pe}}; z-index: 7">
         <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
           <p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #0606F5">Meine Gerichte</p>
           <h2 style="margin: 0; font-weight: 600; font-size: clamp(26px, 3vw, 44px); line-height: 1.1; letter-spacing: -1px; color: #141414">Frisch aus der Küche</h2>
@@ -299,7 +299,7 @@ class Component extends DCLogic {
       var rot = it.r * Math.sin(Math.PI * t);
       var back = ease(seg(p, 0.52 + i * 0.0075, 0.5775 + i * 0.0075));
       x = x + (50 - x) * back;
-      y = y + (it.sy + 19 - y) * back;
+      y = y + (it.sy + 21 - y) * back;
       sc = sc + ((mob ? 0.9 : 0.8) - sc) * back;
       lay[it.k] = { x: r2(x), y: r2(y), tf: 'translate(-50%, -50%) rotate(' + r2(rot) + 'deg) scale(' + r2(sc) + ')' };
       var lin = ease(seg(p, 0.24 + i * 0.049, 0.285 + i * 0.049));
