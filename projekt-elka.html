@@ -15,7 +15,7 @@ a{color:#141414}a:hover{color:#0606F5}
 .pzbox{animation:pzin 1s cubic-bezier(.2,.8,.2,1) both}
 .fl3{animation:pzfloat 4s ease-in-out infinite}
 .fl2{animation:pzfloat 4s ease-in-out .3s infinite}
-@media (max-width: 860px){.intro,.rezept{grid-template-columns:minmax(0,1fr) !important}.rnav{display:none !important}.g2{grid-template-columns:minmax(0,1fr) !important}.lg3,.lg4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.lg5{grid-template-columns:repeat(3,minmax(0,1fr)) !important}}
+@media (max-width: 860px){.intro,.rezept{grid-template-columns:minmax(0,1fr) !important}.rnav{display:none !important}.g2{grid-template-columns:minmax(0,1fr) !important}.lg3,.lg4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.lg5{grid-template-columns:repeat(3,minmax(0,1fr)) !important}.lg8{grid-template-columns:repeat(3,minmax(0,1fr)) !important}.lg3>:first-child{grid-column:1/-1}.lg3>:first-child{aspect-ratio:3/2 !important}}
 @media (prefers-reduced-motion: reduce){.pzbox,.fl2,.fl3{animation:none}}
 @media (max-width: 760px){
 .scroller{height:100dvh !important}
@@ -28,6 +28,7 @@ footer{padding:32px 20px !important;gap:32px !important}
 .gf{transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 </style>
 <style>.scroller{height:auto !important;overflow:visible !important}.stage{height:100vh !important;height:100svh !important}</style>
+<style>.scroller{overflow-x:clip !important;overflow-y:visible !important}header{position:sticky !important;top:0;z-index:100}html{scroll-padding-top:var(--hh,100px)}</style>
 </head>
 <body>
 
@@ -64,60 +65,63 @@ footer{padding:32px 20px !important;gap:32px !important}
         </div>
       </div>
 
-      <figure style="margin: 0; aspect-ratio: 16 / 8; overflow: hidden; border-radius: 4px; background: #EEEEEE">
-        <img src="78d34634a513.jpg" alt="ELKA, Plakat Englischkurse" style="display: block; width: 100%; height: 100%; object-fit: cover">
-      </figure>
-
       <div style="display: flex; flex-direction: column; gap: 20px">
-        <figure class="gf" data-ref="gal.g0.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g0.o}}; transform: translateY({{gal.g0.y}}px)"><img src="a701e6c8200a.jpg" alt="ELKA, Messestand" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-        <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
-          <figure class="gf" data-ref="gal.g1.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g1.o}}; transform: translateY({{gal.g1.y}}px)"><img src="9b740abb1593.jpg" alt="ELKA, Flyer Englischkurse" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g2.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g2.o}}; transform: translateY({{gal.g2.y}}px)"><img src="19b9bed165b2.jpg" alt="ELKA, Flyer mit Foto" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-        </div>
-        <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
-          <figure class="gf" data-ref="gal.g3.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g3.o}}; transform: translateY({{gal.g3.y}}px)"><img src="8e3411e0d3c9.jpg" alt="ELKA, Broschüre, Innenseiten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g4.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g4.o}}; transform: translateY({{gal.g4.y}}px)"><img src="3fb0c8d60e69.jpg" alt="ELKA, Langflyer" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-        </div>
-        <div class="lg4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px">
-          <figure class="gf" data-ref="gal.g5.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g5.o}}; transform: translateY({{gal.g5.y}}px)"><img src="a53a3cbc4c83.jpg" alt="ELKA, Story „Bereit für das nächste Abenteuer?“" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g6.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g6.o}}; transform: translateY({{gal.g6.y}}px)"><img src="83be11f898ab.jpg" alt="ELKA, Story „New Year, New me!“" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g7.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g7.o}}; transform: translateY({{gal.g7.y}}px)"><img src="8dcaaeb95f93.jpg" alt="ELKA, Story Englischkurse" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g8.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g8.o}}; transform: translateY({{gal.g8.y}}px)"><img src="b0b25ab0166b.jpg" alt="ELKA, Story „Gehirn-Workout“" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-        </div>
-        <div class="lg4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px">
-          <figure class="gf" data-ref="gal.g9.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g9.o}}; transform: translateY({{gal.g9.y}}px)"><img src="ab8234bac1b1.jpg" alt="ELKA, Story Neujahrsgruß" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g10.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g10.o}}; transform: translateY({{gal.g10.y}}px)"><img src="967470627f28.jpg" alt="ELKA, Story Sprachkurse" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g11.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g11.o}}; transform: translateY({{gal.g11.y}}px)"><img src="f5351e79e31f.jpg" alt="ELKA, Story Lehrmethode" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g12.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g12.o}}; transform: translateY({{gal.g12.y}}px)"><img src="a56d22027f8c.jpg" alt="ELKA, Story Dozent:innen gesucht" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+        <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+          <figure class="gf" data-ref="gal.g0.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g0.o}}; transform: translateY({{gal.g0.y}}px)"><img src="50a28d780c6b.jpg" alt="ELKA, Bring-a-Friend-Gutschein" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g1.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g1.o}}; transform: translateY({{gal.g1.y}}px)"><img src="bddc8cb0128f.jpg" alt="ELKA, Kundenstopper Sprachkurse" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g2.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g2.o}}; transform: translateY({{gal.g2.y}}px)"><img src="23c368e0c397.jpg" alt="ELKA, Postkarten „Moin!“" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
         </div>
         <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
-          <figure class="gf" data-ref="gal.g13.setRef" data-t-style="margin: 0; aspect-ratio: 1 / 1; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g13.o}}; transform: translateY({{gal.g13.y}}px)"><img src="9e45cb2e0f17.jpg" alt="ELKA, Facebook-Post „Lernen verbindet Generationen“" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g14.setRef" data-t-style="margin: 0; aspect-ratio: 1 / 1; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g14.o}}; transform: translateY({{gal.g14.y}}px)"><img src="b625b843b7dc.jpg" alt="ELKA, Facebook-Post Entdecken" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g15.setRef" data-t-style="margin: 0; aspect-ratio: 1 / 1; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g15.o}}; transform: translateY({{gal.g15.y}}px)"><img src="b2cc44ea376a.jpg" alt="ELKA, Facebook-Post München" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g3.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g3.o}}; transform: translateY({{gal.g3.y}}px)"><img src="e5e851154e0c.jpg" alt="ELKA, Zeitschriftenanzeige München" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g4.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g4.o}}; transform: translateY({{gal.g4.y}}px)"><img src="c5f3fa0dfe88.jpg" alt="ELKA, Digitalanzeige Celler Zeitung" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g5.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g5.o}}; transform: translateY({{gal.g5.y}}px)"><img src="000030cd27f2.jpg" alt="ELKA, CD-Cover Englischkurs" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+        </div>
+        <div class="lg4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px">
+          <figure class="gf" data-ref="gal.g6.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 5; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g6.o}}; transform: translateY({{gal.g6.y}}px)"><img src="54a937a2b772.jpg" alt="ELKA, Instagram-Story „Wir freuen uns auf dich!“" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g7.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 5; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g7.o}}; transform: translateY({{gal.g7.y}}px)"><img src="b372411c4e5b.jpg" alt="ELKA, WhatsApp-Status „Wir freuen uns auf dich!“" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g8.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 5; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g8.o}}; transform: translateY({{gal.g8.y}}px)"><img src="781a2691cc8b.jpg" alt="ELKA, Facebook-Anzeige Kursleitung Italienisch" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g9.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 5; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g9.o}}; transform: translateY({{gal.g9.y}}px)"><img src="53e22c74299e.jpg" alt="ELKA, Geschenkanhänger Weihnachten" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+        </div>
+        <figure class="gf" data-ref="gal.g10.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g10.o}}; transform: translateY({{gal.g10.y}}px)"><img src="a701e6c8200a.jpg" alt="ELKA, Messestand" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+        <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+          <figure class="gf" data-ref="gal.g11.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g11.o}}; transform: translateY({{gal.g11.y}}px)"><img src="9b740abb1593.jpg" alt="ELKA, Flyer Englischkurse" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g12.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g12.o}}; transform: translateY({{gal.g12.y}}px)"><img src="19b9bed165b2.jpg" alt="ELKA, Flyer mit Foto" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
         </div>
         <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
-          <figure class="gf" data-ref="gal.g16.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g16.o}}; transform: translateY({{gal.g16.y}}px)"><img src="c2cfc2f84d32.jpg" alt="ELKA, Zeitungsanzeige" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g17.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g17.o}}; transform: translateY({{gal.g17.y}}px)"><img src="02bcfdc03432.jpg" alt="ELKA, Kinowerbung" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g13.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g13.o}}; transform: translateY({{gal.g13.y}}px)"><img src="8e3411e0d3c9.jpg" alt="ELKA, Broschüre, Innenseiten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g14.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g14.o}}; transform: translateY({{gal.g14.y}}px)"><img src="3fb0c8d60e69.jpg" alt="ELKA, Langflyer" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+        </div>
+        <div class="lg8" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px">
+          <figure class="gf" data-ref="gal.g15.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g15.o}}; transform: translateY({{gal.g15.y}}px)"><img src="a53a3cbc4c83.jpg" alt="ELKA, Story „Bereit für das nächste Abenteuer?“" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g16.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g16.o}}; transform: translateY({{gal.g16.y}}px)"><img src="83be11f898ab.jpg" alt="ELKA, Story „New Year, New me!“" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g17.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g17.o}}; transform: translateY({{gal.g17.y}}px)"><img src="8dcaaeb95f93.jpg" alt="ELKA, Story Englischkurse" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g18.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g18.o}}; transform: translateY({{gal.g18.y}}px)"><img src="b0b25ab0166b.jpg" alt="ELKA, Story „Gehirn-Workout“" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g19.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g19.o}}; transform: translateY({{gal.g19.y}}px)"><img src="ab8234bac1b1.jpg" alt="ELKA, Story Neujahrsgruß" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g20.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 7; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g20.o}}; transform: translateY({{gal.g20.y}}px)"><img src="967470627f28.jpg" alt="ELKA, Story Sprachkurse" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+        </div>
+        <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+          <figure class="gf" data-ref="gal.g21.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g21.o}}; transform: translateY({{gal.g21.y}}px)"><img src="c2cfc2f84d32.jpg" alt="ELKA, Zeitungsanzeige" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g22.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g22.o}}; transform: translateY({{gal.g22.y}}px)"><img src="02bcfdc03432.jpg" alt="ELKA, Kinowerbung" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
         </div>
         <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
-          <figure class="gf" data-ref="gal.g18.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g18.o}}; transform: translateY({{gal.g18.y}}px)"><img src="ef4f7840b626.jpg" alt="ELKA, Kundenstopper" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g19.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g19.o}}; transform: translateY({{gal.g19.y}}px)"><img src="918e80d599a2.jpg" alt="ELKA, Türhänger" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g20.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g20.o}}; transform: translateY({{gal.g20.y}}px)"><img src="0661734c2aaa.jpg" alt="ELKA, Broschüre, Kontaktseite" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g23.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g23.o}}; transform: translateY({{gal.g23.y}}px)"><img src="ef4f7840b626.jpg" alt="ELKA, Kundenstopper" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g24.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g24.o}}; transform: translateY({{gal.g24.y}}px)"><img src="918e80d599a2.jpg" alt="ELKA, Türhänger" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g25.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g25.o}}; transform: translateY({{gal.g25.y}}px)"><img src="0661734c2aaa.jpg" alt="ELKA, Broschüre, Kontaktseite" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
         </div>
         <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
-          <figure class="gf" data-ref="gal.g21.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g21.o}}; transform: translateY({{gal.g21.y}}px)"><img src="435c1d51f524.jpg" alt="ELKA, Weihnachts- und Neujahrskarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g22.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g22.o}}; transform: translateY({{gal.g22.y}}px)"><img src="1f211d1894ca.jpg" alt="ELKA, Visitenkarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-          <figure class="gf" data-ref="gal.g23.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g23.o}}; transform: translateY({{gal.g23.y}}px)"><img src="a7d65dd8923b.jpg" alt="ELKA, Empfehlungskarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g26.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g26.o}}; transform: translateY({{gal.g26.y}}px)"><img src="435c1d51f524.jpg" alt="ELKA, Weihnachts- und Neujahrskarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g27.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g27.o}}; transform: translateY({{gal.g27.y}}px)"><img src="1f211d1894ca.jpg" alt="ELKA, Visitenkarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <figure class="gf" data-ref="gal.g28.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g28.o}}; transform: translateY({{gal.g28.y}}px)"><img src="a7d65dd8923b.jpg" alt="ELKA, Empfehlungskarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
         </div>
       </div>
 
-      <a href="projekt-how-to-be-human.html" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center; text-decoration: none; color: #141414; border-top: 1px solid #EEEEEE; padding-top: 48px" class="g2">
+      <a href="projekt-haben-oder-sein.html" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center; text-decoration: none; color: #141414; border-top: 1px solid #EEEEEE; padding-top: 48px" class="g2">
         <span style="display: flex; flex-direction: column; gap: 10px">
           <span style="font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #0606F5">Nächstes Gericht</span>
-          <span style="font-weight: 600; font-size: clamp(24px, 2.6vw, 38px); line-height: 1.1; display: inline-flex; align-items: center; gap: 12px">How to be Human
+          <span style="font-weight: 600; font-size: clamp(24px, 2.6vw, 38px); line-height: 1.1; display: inline-flex; align-items: center; gap: 12px">Haben oder Sein
             <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0606F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span>
         </span>
-        <img src="2cad0daf92aa.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px">
+        <img src="b25396bb851d.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px">
       </a>
 
       <div style="border-top: 1px solid #EEEEEE; padding-top: 20px; font-size: 12px; line-height: 1.7; color: #555555">
@@ -142,12 +146,13 @@ footer{padding:32px 20px !important;gap:32px !important}
         <div style="display: flex; flex-direction: column; gap: 8px">
           <a href="mailto:designbytoni@gmx.de" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>designbytoni@gmx.de</a>
           <a href="https://www.instagram.com/designbytoni.de/" target="_blank" rel="noopener" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="#141414"></circle></svg>Instagram</a>
+          <a href="https://www.linkedin.com/in/antonia-volk-7a009320b/" target="_blank" rel="noopener" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-7"></path><path d="M12 13.5a2.5 2.5 0 0 1 5 0V17"></path></svg>LinkedIn</a>
         </div>
       </div>
     </div>
     <div style="border-top: 1px solid #D4D4D4; padding-top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #555555">
       <span>© 2026 DesignByToni</span>
-      <span style="display: flex; gap: 20px"><a href="#" style="color: #555555; text-decoration: none">Impressum</a><a href="#" style="color: #555555; text-decoration: none">Datenschutzerklärung</a></span>
+      <span style="display: flex; gap: 20px"><a href="impressum.html" style="color: #555555; text-decoration: none">Impressum</a><a href="datenschutz.html" style="color: #555555; text-decoration: none">Datenschutzerklärung</a></span>
     </div>
   </footer>
 </div>
@@ -198,7 +203,7 @@ function __dcBoot(props) {
 <script>
 
 var KEYS = ['warum', 'fuerwen', 'wie', 'wodurch', 'wirkung'];
-var NG = 24;
+var NG = 29;
 function clamp01(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
 function ease(t) { return 1 - Math.pow(1 - t, 3); }
 function r2(v) { return Math.round(v * 100) / 100; }
@@ -302,5 +307,6 @@ class Component extends DCLogic {
 
 __dcBoot({});
 </script>
+<script>(function(){var h=document.querySelector("header");if(!h)return;function u(){document.documentElement.style.setProperty("--hh",h.offsetHeight+"px")}u();window.addEventListener("resize",u);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(u)})();</script>
 </body>
 </html>

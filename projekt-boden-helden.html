@@ -15,7 +15,7 @@ a{color:#141414}a:hover{color:#0606F5}
 .pzbox{animation:pzin 1s cubic-bezier(.2,.8,.2,1) both}
 .fl3{animation:pzfloat 4s ease-in-out infinite}
 .fl2{animation:pzfloat 4s ease-in-out .3s infinite}
-@media (max-width: 860px){.intro,.rezept{grid-template-columns:minmax(0,1fr) !important}.rnav{display:none !important}.g2{grid-template-columns:minmax(0,1fr) !important}.lg3,.lg4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width: 860px){.intro,.rezept{grid-template-columns:minmax(0,1fr) !important}.rnav{display:none !important}.g2{grid-template-columns:minmax(0,1fr) !important}.lg3,.lg4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.lg3>:first-child{grid-column:1/-1}}
 @media (prefers-reduced-motion: reduce){.pzbox,.fl2,.fl3{animation:none}}
 @media (max-width: 760px){
 .scroller{height:100dvh !important}
@@ -28,6 +28,7 @@ footer{padding:32px 20px !important;gap:32px !important}
 .gf{transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 </style>
 <style>.scroller{height:auto !important;overflow:visible !important}.stage{height:100vh !important;height:100svh !important}</style>
+<style>.scroller{overflow-x:clip !important;overflow-y:visible !important}header{position:sticky !important;top:0;z-index:100}html{scroll-padding-top:var(--hh,100px)}</style>
 </head>
 <body>
 
@@ -58,7 +59,7 @@ footer{padding:32px 20px !important;gap:32px !important}
             <dl style="margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 32px; font-size: 14px">
               <div><dt style="color: #555555">Kunde</dt><dd style="margin: 4px 0 0">Umweltbildungsort Gertrudenhof e.V.</dd></div>
               <div><dt style="color: #555555">Jahr</dt><dd style="margin: 4px 0 0">Sommersemester 2024</dd></div>
-              <div><dt style="color: #555555">Leistungen</dt><dd style="margin: 4px 0 0">Logo, Farben, Schriften, Bildwelt, Print, Kampagne, Leitsysteme</dd></div>
+              <div><dt style="color: #555555">Leistungen</dt><dd style="margin: 4px 0 0">Corporate Identity, Corporate Design, Verpackung, Kampagne</dd></div>
             </dl>
           </div>
         </div>
@@ -74,54 +75,60 @@ footer{padding:32px 20px !important;gap:32px !important}
             <h2 style="margin: 0; font-weight: 600; font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -0.5px">Corporate Design</h2>
             <p style="margin: 0; font-size: 15px; color: #555555">Logo, Farben, Schriften, Leitmotiv und Anwendungen.</p>
           </div>
-          <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+          <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
             <figure class="gf" data-ref="gal.g0.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g0.o}}; transform: translateY({{gal.g0.y}}px)"><img src="1ddce2be44f3.jpg" alt="Boden Helden, Primär-Logo" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
             <figure class="gf" data-ref="gal.g1.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g1.o}}; transform: translateY({{gal.g1.y}}px)"><img src="fb3acf06c40c.jpg" alt="Boden Helden, Leitmotiv Regenwurm" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-          </div>
-          <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
             <figure class="gf" data-ref="gal.g2.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g2.o}}; transform: translateY({{gal.g2.y}}px)"><img src="e5ac31d047f0.jpg" alt="Boden Helden, Logo-Varianten in den Hausfarben" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g3.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g3.o}}; transform: translateY({{gal.g3.y}}px)"><img src="d2b324b3e8b5.jpg" alt="Boden Helden, Logo-Varianten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g4.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g4.o}}; transform: translateY({{gal.g4.y}}px)"><img src="1b67ef0f9ecd.jpg" alt="Boden Helden, Logo-Varianten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
           </div>
           <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
-            <figure class="gf" data-ref="gal.g5.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g5.o}}; transform: translateY({{gal.g5.y}}px)"><img src="2382bc0e65d4.jpg" alt="Boden Helden, Hausfarben" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g6.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g6.o}}; transform: translateY({{gal.g6.y}}px)"><img src="dd9ee7c5c4f2.jpg" alt="Boden Helden, Hausschriften Fractul und Myriad Pro" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g7.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g7.o}}; transform: translateY({{gal.g7.y}}px)"><img src="ccb907726d22.jpg" alt="Boden Helden, Sicherheitsraum" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
+            <figure class="gf" data-ref="gal.g3.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g3.o}}; transform: translateY({{gal.g3.y}}px)"><img src="2382bc0e65d4.jpg" alt="Boden Helden, Hausfarben" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
+            <figure class="gf" data-ref="gal.g4.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g4.o}}; transform: translateY({{gal.g4.y}}px)"><img src="dd9ee7c5c4f2.jpg" alt="Boden Helden, Hausschriften Fractul und Myriad Pro" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
+            <figure class="gf" data-ref="gal.g5.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g5.o}}; transform: translateY({{gal.g5.y}}px)"><img src="ccb907726d22.jpg" alt="Boden Helden, Sicherheitsraum" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
           </div>
           <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
-            <figure class="gf" data-ref="gal.g8.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g8.o}}; transform: translateY({{gal.g8.y}}px)"><img src="bf8b5692b746.jpg" alt="Boden Helden, Regenwürmer in den Hausfarben" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g9.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g9.o}}; transform: translateY({{gal.g9.y}}px)"><img src="448c19a8ef4d.jpg" alt="Boden Helden, Regenwurm-Muster" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g10.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g10.o}}; transform: translateY({{gal.g10.y}}px)"><img src="ac18b649c944.jpg" alt="Boden Helden, Claim" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
+            <figure class="gf" data-ref="gal.g6.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g6.o}}; transform: translateY({{gal.g6.y}}px)"><img src="bf8b5692b746.jpg" alt="Boden Helden, Regenwürmer in den Hausfarben" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
+            <figure class="gf" data-ref="gal.g7.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g7.o}}; transform: translateY({{gal.g7.y}}px)"><img src="448c19a8ef4d.jpg" alt="Boden Helden, Regenwurm-Muster" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
+            <figure class="gf" data-ref="gal.g8.setRef" data-t-style="margin: 0; aspect-ratio: 16 / 9; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g8.o}}; transform: translateY({{gal.g8.y}}px)"><img src="ac18b649c944.jpg" alt="Boden Helden, Claim" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
           </div>
           <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
-            <figure class="gf" data-ref="gal.g11.setRef" data-t-style="margin: 0; aspect-ratio: 1400 / 973; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g11.o}}; transform: translateY({{gal.g11.y}}px)"><img src="6db2787fa27e.jpg" alt="Boden Helden, Visitenkarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-            <figure class="gf" data-ref="gal.g12.setRef" data-t-style="margin: 0; aspect-ratio: 1400 / 973; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g12.o}}; transform: translateY({{gal.g12.y}}px)"><img src="b432099bae3a.jpg" alt="Boden Helden, Briefbogen" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+            <figure class="gf" data-ref="gal.g9.setRef" data-t-style="margin: 0; aspect-ratio: 1400 / 973; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g9.o}}; transform: translateY({{gal.g9.y}}px)"><img src="6db2787fa27e.jpg" alt="Boden Helden, Visitenkarten" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+            <figure class="gf" data-ref="gal.g10.setRef" data-t-style="margin: 0; aspect-ratio: 1400 / 973; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g10.o}}; transform: translateY({{gal.g10.y}}px)"><img src="b432099bae3a.jpg" alt="Boden Helden, Briefbogen" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
           </div>
           <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
-            <figure class="gf" data-ref="gal.g13.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g13.o}}; transform: translateY({{gal.g13.y}}px)"><img src="5c802ffd86a0.jpg" alt="Boden Helden, Interaktive Wand" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
-            <figure class="gf" data-ref="gal.g14.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g14.o}}; transform: translateY({{gal.g14.y}}px)"><img src="ab6ab84c4bbd.jpg" alt="Boden Helden, Regenwürmer in der Hand" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+            <figure class="gf" data-ref="gal.g11.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g11.o}}; transform: translateY({{gal.g11.y}}px)"><img src="5c802ffd86a0.jpg" alt="Boden Helden, Interaktive Wand" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+            <figure class="gf" data-ref="gal.g12.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g12.o}}; transform: translateY({{gal.g12.y}}px)"><img src="ab6ab84c4bbd.jpg" alt="Boden Helden, Regenwürmer in der Hand" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
           </div>
         </div>
-        <div class="ci" style="display: flex; flex-direction: column; gap: 14px; max-width: 980px">
+        <div class="ci" style="display: flex; flex-direction: column; gap: 20px">
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; border-bottom: 1px solid #EEEEEE; padding-bottom: 14px">
+            <h2 style="margin: 0; font-weight: 600; font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -0.5px">Kampagne</h2>
+            <p style="margin: 0; font-size: 15px; color: #555555">Plakate mit Augenzwinkern.</p>
+          </div>
+          <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+            <figure class="gf" data-ref="gal.g13.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g13.o}}; transform: translateY({{gal.g13.y}}px)"><img src="e4e4320fcf02.jpg" alt="Boden Helden, Plakat „Kein Dramalama, nur harte Arbeit!“" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+            <figure class="gf" data-ref="gal.g14.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g14.o}}; transform: translateY({{gal.g14.y}}px)"><img src="bbac9f73fa31.jpg" alt="Boden Helden, Plakat „Wenn das Leben dir Erde gibt“" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+            <figure class="gf" data-ref="gal.g15.setRef" data-t-style="margin: 0; aspect-ratio: 3 / 2; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g15.o}}; transform: translateY({{gal.g15.y}}px)"><img src="a3793d956ef6.jpg" alt="Boden Helden, Plakat „Die einzige Fitness-Community“" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          </div>
+        </div>
+        <div class="ci" style="display: flex; flex-direction: column; gap: 20px">
           <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; border-bottom: 1px solid #EEEEEE; padding-bottom: 14px">
             <h2 style="margin: 0; font-weight: 600; font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -0.5px">Corporate Identity</h2>
             <p style="margin: 0; font-size: 15px; color: #555555">Zielgruppen und Bildwelt.</p>
           </div>
-          <div class="lg3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
-            <figure class="gf" data-ref="gal.g15.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g15.o}}; transform: translateY({{gal.g15.y}}px)"><img src="cdd843f6970d.jpg" alt="Boden Helden, Zielgruppen" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g16.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g16.o}}; transform: translateY({{gal.g16.y}}px)"><img src="61421eab36ae.jpg" alt="Boden Helden, Bildwelt" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
-            <figure class="gf" data-ref="gal.g17.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #EEEEEE; overflow: hidden; border-radius: 4px; opacity: {{gal.g17.o}}; transform: translateY({{gal.g17.y}}px)"><img src="497b62782a7f.jpg" alt="Boden Helden, Regenwurm" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></figure>
+          <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+            <figure class="gf" data-ref="gal.g16.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g16.o}}; transform: translateY({{gal.g16.y}}px)"><img src="cdd843f6970d.jpg" alt="Boden Helden, Zielgruppen" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
+            <figure class="gf" data-ref="gal.g17.setRef" data-t-style="margin: 0; aspect-ratio: 4 / 3; background: #FFFFFF; border: 1px solid #E2E2E2; overflow: hidden; border-radius: 4px; opacity: {{gal.g17.o}}; transform: translateY({{gal.g17.y}}px)"><img src="61421eab36ae.jpg" alt="Boden Helden, Bildwelt" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: contain"></figure>
           </div>
         </div>
       </div>
 
-      <a href="projekt-haben-oder-sein.html" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center; text-decoration: none; color: #141414; border-top: 1px solid #EEEEEE; padding-top: 48px" class="g2">
+      <a href="projekt-elka.html" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center; text-decoration: none; color: #141414; border-top: 1px solid #EEEEEE; padding-top: 48px" class="g2">
         <span style="display: flex; flex-direction: column; gap: 10px">
           <span style="font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #0606F5">Nächstes Gericht</span>
-          <span style="font-weight: 600; font-size: clamp(24px, 2.6vw, 38px); line-height: 1.1; display: inline-flex; align-items: center; gap: 12px">Haben oder Sein
+          <span style="font-weight: 600; font-size: clamp(24px, 2.6vw, 38px); line-height: 1.1; display: inline-flex; align-items: center; gap: 12px">ELKA, Konzepte im Alter
             <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0606F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span>
         </span>
-        <img src="b25396bb851d.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px">
+        <img src="78d34634a513.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px">
       </a>
 
       <div style="border-top: 1px solid #EEEEEE; padding-top: 20px; font-size: 12px; line-height: 1.7; color: #555555">
@@ -146,12 +153,13 @@ footer{padding:32px 20px !important;gap:32px !important}
         <div style="display: flex; flex-direction: column; gap: 8px">
           <a href="mailto:designbytoni@gmx.de" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>designbytoni@gmx.de</a>
           <a href="https://www.instagram.com/designbytoni.de/" target="_blank" rel="noopener" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="#141414"></circle></svg>Instagram</a>
+          <a href="https://www.linkedin.com/in/antonia-volk-7a009320b/" target="_blank" rel="noopener" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-7"></path><path d="M12 13.5a2.5 2.5 0 0 1 5 0V17"></path></svg>LinkedIn</a>
         </div>
       </div>
     </div>
     <div style="border-top: 1px solid #D4D4D4; padding-top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #555555">
       <span>© 2026 DesignByToni</span>
-      <span style="display: flex; gap: 20px"><a href="#" style="color: #555555; text-decoration: none">Impressum</a><a href="#" style="color: #555555; text-decoration: none">Datenschutzerklärung</a></span>
+      <span style="display: flex; gap: 20px"><a href="impressum.html" style="color: #555555; text-decoration: none">Impressum</a><a href="datenschutz.html" style="color: #555555; text-decoration: none">Datenschutzerklärung</a></span>
     </div>
   </footer>
 </div>
@@ -306,5 +314,6 @@ class Component extends DCLogic {
 
 __dcBoot({});
 </script>
+<script>(function(){var h=document.querySelector("header");if(!h)return;function u(){document.documentElement.style.setProperty("--hh",h.offsetHeight+"px")}u();window.addEventListener("resize",u);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(u)})();</script>
 </body>
 </html>

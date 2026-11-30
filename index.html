@@ -25,6 +25,8 @@ footer{padding:32px 20px !important;gap:32px !important}
 }
 </style>
 <style>.scroller{height:auto !important;overflow:visible !important}.stage{height:100vh !important;height:100svh !important}</style>
+<style>.scroller{overflow-x:clip !important;overflow-y:visible !important}header{position:sticky !important;top:0;z-index:100}html{scroll-padding-top:var(--hh,100px)}</style>
+<style>.stage{top:var(--hh,0px) !important;height:calc(100vh - var(--hh,0px)) !important;height:calc(100svh - var(--hh,0px)) !important}</style>
 </head>
 <body>
 
@@ -153,12 +155,13 @@ footer{padding:32px 20px !important;gap:32px !important}
         <div style="display: flex; flex-direction: column; gap: 8px">
           <a href="mailto:designbytoni@gmx.de" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>designbytoni@gmx.de</a>
           <a href="https://www.instagram.com/designbytoni.de/" target="_blank" rel="noopener" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="#141414"></circle></svg>Instagram</a>
+          <a href="https://www.linkedin.com/in/antonia-volk-7a009320b/" target="_blank" rel="noopener" style="color: #141414; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-7"></path><path d="M12 13.5a2.5 2.5 0 0 1 5 0V17"></path></svg>LinkedIn</a>
         </div>
       </div>
     </div>
     <div style="border-top: 1px solid #D4D4D4; padding-top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #555555">
       <span>© 2026 DesignByToni</span>
-      <span style="display: flex; gap: 20px"><a href="#" style="color: #555555; text-decoration: none">Impressum</a><a href="#" style="color: #555555; text-decoration: none">Datenschutzerklärung</a></span>
+      <span style="display: flex; gap: 20px"><a href="impressum.html" style="color: #555555; text-decoration: none">Impressum</a><a href="datenschutz.html" style="color: #555555; text-decoration: none">Datenschutzerklärung</a></span>
     </div>
   </footer>
 </div>
@@ -292,10 +295,10 @@ class Component extends DCLogic {
       y = y + (it.sy + 19 - y) * back;
       sc = sc + ((mob ? 0.9 : 0.8) - sc) * back;
       lay[it.k] = { x: r2(x), y: r2(y), tf: 'translate(-50%, -50%) rotate(' + r2(rot) + 'deg) scale(' + r2(sc) + ')' };
-      var lo = seg(p, 0.72 - i * 0.03, 0.8 - i * 0.03) * (1 - seg(p, 0.84, 0.88));
-      lab[it.k] = { o: r2(lo), dx: r2((1 - lo) * 24) };
+      var lo = (p >= 0.76 - i * 0.03 && p < 0.86) ? 1 : 0;
+      lab[it.k] = { o: lo, dx: 0 };
     });
-    function txt(o, from) { return { o: r2(o), y: r2((1 - o) * from) }; }
+    function txt(on) { return { o: on ? 1 : 0, y: 0 }; }
     return {
       setTrack: this.setTrack,
       setScroller: this.setScroller,
@@ -304,10 +307,10 @@ class Component extends DCLogic {
       layW: mob ? 'min(70vw, 320px)' : 'clamp(300px, 34vw, 480px)',
       labX: mob ? 48 : 56,
       lab: lab,
-      plate: { o: r2(1 - seg(p, 0.12, 0.3)), y: r2(45 + seg(p, 0.12, 0.3) * 6) },
-      t0: txt(1 - seg(p, 0.05, 0.13), -24),
-      t2: txt(seg(p, 0.16, 0.24) * (1 - seg(p, 0.84, 0.88)), 24),
-      fin: { o: r2(seg(p, 0.9, 0.97)), y: r2((1 - seg(p, 0.9, 0.97)) * 30), pe: p > 0.9 ? 'auto' : 'none' },
+      plate: { o: p < 0.12 ? 1 : 0, y: 45 },
+      t0: txt(p < 0.1),
+      t2: txt(p >= 0.1 && p < 0.86),
+      fin: { o: p >= 0.9 ? 1 : 0, y: 0, pe: p >= 0.9 ? 'auto' : 'none' },
       barW: r2(p * 100)
     };
   }
@@ -315,5 +318,6 @@ class Component extends DCLogic {
 
 __dcBoot({"vorschau": 0});
 </script>
+<script>(function(){var h=document.querySelector("header");if(!h)return;function u(){document.documentElement.style.setProperty("--hh",h.offsetHeight+"px")}u();window.addEventListener("resize",u);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(u)})();</script>
 </body>
 </html>
